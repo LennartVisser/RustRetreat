@@ -3,66 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>RustRetreat</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-        }
-        header {
-            background: #283593;
-            color: white;
-            padding: 10px 20px;
-            text-align: center;
-        }
-        nav {
-            display: flex;
-            justify-content: center;
-            background: #3949ab;
-        }
-        nav a {
-            color: white;
-            padding: 14px 20px;
-            text-decoration: none;
-            text-align: center;
-        }
-        nav a:hover {
-            background: #1e88e5;
-        }
-        section {
-            padding: 20px;
-            max-width: 800px;
-            margin: auto;
-            background: white;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-        }
-    </style>
+    <title>Rust Retreat</title>
 </head>
 <body>
     <header>
-        <h1>Welcome to RustRetreat</h1>
+        <h1>Welcome to Rust Retreat!</h1>
     </header>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#discord">Discord</a>
-        <a href="#donation">Donation</a>
-        <a href="#wipe-info">Wipe Info</a>
-        <a href="#contact">Contact</a>
-    </nav>
-    <section>
-        <h2>Home</h2>
-        <p>Welcome to our Rust server retreat! Join us for a thrilling gaming experience.</p>
-        <h2>Discord</h2>
-        <p>Join our Discord community for updates and discussions.</p>
-        <h2>Donation</h2>
-        <p>Your donations help us keep the server running. Thank you for your support!</p>
-        <h2>Wipe Info</h2>
-        <p>Check here for information about server wipes and schedules.</p>
-        <h2>Contact</h2>
-        <p>If you have any questions, feel free to reach out!</p>
-    </section>
+    <main>
+        <section>
+            <h2>Join Our Discord!</h2>
+            <p><a href="https://discord.gg/yourdiscordlink">Click here to join our Discord</a></p>
+        </section>
+        <section>
+            <h2>Support Us</h2>
+            <p>If you enjoy our community and want to support us, please consider donating:</p>
+            <p><a href="https://yourdonationlink">Donate here</a></p>
+        </section>
+        <section>
+            <h2>Wipe Schedule</h2>
+            <p>Our upcoming wipe schedule is as follows:</p>
+            <ul>
+                <li>April 2026: Date 1</li>
+                <li>May 2026: Date 2</li>
+                <!-- Add additional dates as needed -->
+            </ul>
+        </section>
+        <section>
+            <h2>Contact Us</h2>
+            <form action="/submit_contact_form" method="POST">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Rust Retreat. All rights reserved.</p>
+    </footer>
 </body>
 </html>
